@@ -6,6 +6,7 @@
 * `class` must be respected.
 * `data-modal-js` attribute must be the same as in the modal.
 
+
 ```HTML
 <div class="modal-js" data-modal-js="unique-modal-id-name">
 	<div class="container">
@@ -32,6 +33,18 @@
 
 ##### `no-padding`
 * Adding this class to an element will make to touch the left and right edges.
+
+---
+
+### Example to add an element side to side
+* This is an example to add an image, side to side (touching the left and right edges) inside the content.
+* Note that the `div` has `no-padding` class.
+
+```HTML
+<div class="no-padding">
+	<img src="https://www.talkwalker.com/images/2020/blog-headers/image-analysis.png" alt="">
+</div>
+```
 
 ---
 
