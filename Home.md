@@ -37,7 +37,7 @@
 ---
 
 ### Example to add an element side to side
-* This is an example to add an image, side to side (touching the left and right edges) inside the content.
+* This is an example to add an element, side to side inside the content (touching the left and right edges).
 * Note that the `div` has `no-padding` class.
 
 ```HTML
