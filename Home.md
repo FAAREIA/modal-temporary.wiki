@@ -28,6 +28,13 @@
 
 ---
 
+### Helper classes
+
+##### `no-padding`
+* Adding this class to an element will make to touch the left and right edges.
+
+---
+
 ### CSS Variables
 
 ##### `--modal-js--background`
@@ -55,6 +62,18 @@
 * Sets the maximum width of the container.
 * The default value is: `782px`
 
-##### `--modal-js--content--padding`
-* Sets the padding of the content, so that it's not over the edges.
-* The default value is: `20px 24px 20px 24px` (top right bottom left)
+##### `--modal-js--content--padding-bottom`
+* Sets the padding-bottom of the content, so that it's not over the edges.
+* The default value is: `20px`
+
+##### `--modal-js--content--padding-left`
+* Sets the padding-bottom of the content, so that it's not over the edges.
+* The default value is: `24px`
+
+##### `--modal-js--content--padding-right`
+* Sets the padding-bottom of the content, so that it's not over the edges.
+* The default value is: `24px`
+
+##### `--modal-js--content--padding-top`
+* Sets the padding-bottom of the content, so that it's not over the edges.
+* The default value is: `20px`
