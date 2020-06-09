@@ -3,6 +3,7 @@
 ```HTML
 <button class="button-modal-js" data-modal-js="unique-modal-id-name" type="button">Open unique modal id</button>
 ```
+* `class` must be respected.
 * `data-modal-js` attribute must be the same as in the modal.
 
 ```HTML
@@ -21,6 +22,7 @@
 	</div>
 </div>
 ```
+* `class` must be respected.
 * `data-modal-js` attribute must be the same as in the button.
 * `<div class="content"></div>` can have any content inside. This demo contains an `h2` and `p`, but it's only a demo.
 
@@ -54,5 +56,5 @@
 * The default value is: `782px`
 
 ##### `--modal-js--content--padding`
-* Sets the padding of the content container, so that the content is not over the edges.
-* The default value is: `20px 24px` (20px for top and bottom, 24px for right and left)
+* Sets the padding of the content, so that it's not over the edges.
+* The default value is: `20px 24px 20px 24px` (top right bottom left)
