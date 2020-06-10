@@ -1,19 +1,9 @@
-### HTML Structures
+### Modal HTML Structure
 
 ```HTML
-<button class="button-modal-js" data-modal-js="unique-modal-id-name" type="button">Open unique modal id</button>
-```
-* `class` must be respected.
-* `data-modal-js` attribute must be the same as in the modal.
-
-
-```HTML
-<div class="modal-js" data-modal-js="unique-modal-id-name">
+<div class="modal-js" data-modal-js="">
 	<div class="container">
-		<div class="content">
-			<h2>Title of the modal</h2>
-			<p>Content of the modal</p>
-		</div>
+		<div class="content"></div>
 		<button class="close-button" type="button">
 			<svg viewBox="0 0 24 24">
 				<polygon points="12,13.9 22.1,23.9 24,22 13.9,12 23.9,1.9 22,0 12,10.1 1.9,0.1 0,2 10.1,12 0.1,22.1 2,24"/>
@@ -23,9 +13,48 @@
 	</div>
 </div>
 ```
+
+**This HTML structure is within the JS file and only admits some configurations**.
+
+---
+
+### Create a Modal
+To create a modal you must use the following code:
+```JS
+const modalConfig = {
+	background: 'rgba(0, 0, 0, 0.6)',
+	body: '<p>Hello modal, ANY HTML can be inserted here.</p>',
+	containerBackground: '#FFFFFF',
+	heading: '<h2>Hello heading</h2>',
+	id: 'unique-modal-id-name',
+	opened: 0
+};
+
+window.onload = () => createModal(modalConfig);
+```
+
+* `modalConfig` is an object that has all the possible configurations.
+* `background` is the background color of the modal. If omitted, defaults to 'rgba(0, 0, 0, 0.6)'.
+* `body` it must be a single line HTML. It's mandatory.
+* `containerBackground` is the background color of the container. If omitted, defaults to '#FFFFFF'.
+* `heading` it must be a single line HTML. It's mandatory.
+* `id` is a unique id name and it's only useful if a button opens the modal. It's mandatory.
+* `opened` can be `0` or `1`. If `0`, modal is initially hidden. If omitted defaults to `1`.
+
+Also note that in `modal-js.js` file, there is `const` value that must be defined so that modal-js styles are called.
+```JS
+const modalJsCssUrl = 'css/modal-js.css';
+```
+
+---
+
+### Button HTML Structure
+
+```HTML
+<button class="button-modal-js" data-modal-js="unique-modal-id-name" type="button">Open unique modal id</button>
+```
 * `class` must be respected.
-* `data-modal-js` attribute must be the same as in the button.
-* `<div class="content"></div>` can have any content inside. This demo contains an `h2` and `p`, but it's only a demo.
+* `data-modal-js` attribute value must be the same as in the modal.
 
 ---
 
@@ -49,6 +78,7 @@
 ---
 
 ### CSS Variables
+* This variables can be setted via CSS and only a few of them can be setted from javascript when `createModal` is called.
 
 ##### `--modal-js--background`
 * Sets the background color of the modal.
@@ -96,21 +126,16 @@
 ### Real Example
 
 ```HTML
-<button class="button-modal-js" data-modal-js="more-details" type="button">Check more details</button>
-<div class="modal-js" data-modal-js="more-details" style="--modal-js--container--background: #FBF59D; --modal-js--container--max-width: 480px; --modal-js--content--padding-top: 0; ">
-	<div class="container">
-		<div class="content">
-			<p class="no-padding" style="background: white; text-align: center;">
-				We're Dedicated to Keeping our Patients Safe
-			</p>
-			<p>We’ve always followed standard universal precautions issued by the CDC and ADA to help protect every one of our patients and team members from the many infectious diseases that we are potentially exposed to on a daily basis. We will continue to enact an even higher standard of infection-control until this health risk is fully resolved. Additionally, we are following the same stringent sterilization and disinfection strategies we have in place during the flu season, including frequent cleaning of all office door handles, chairs, bathrooms, public areas, and surfaces with EPA-approved, intermediate-level disinfectant as per the recommendations from the Centers for Disease Control and Prevention (CDC). Please be assured we’ve got all of the essential safety supplies and equipment we need to keep you and our team safe and healthy.</p>
-		</div>
-		<button class="close-button" type="button">
-			<svg viewBox="0 0 24 24">
-				<polygon points="12,13.9 22.1,23.9 24,22 13.9,12 23.9,1.9 22,0 12,10.1 1.9,0.1 0,2 10.1,12 0.1,22.1 2,24"/>
-			</svg>
-			Close
-		</button>
-	</div>
-</div>
+<main>
+	<button class="button-modal-js" data-modal-js="work-details" type="button">Check details</button>
+</main>
+<script>
+	const modalConfig = {
+		body: '<p>This is a list of details</p><ul><li>Detail 01</li><li>Detail 02</li></ul>',
+		heading: '<h2>Details</h2>',
+		id: 'work-details'
+	};
+
+	window.onload = () => createModal(modalConfig);
+</script>
 ```
