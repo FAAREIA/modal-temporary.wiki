@@ -1,4 +1,18 @@
-### Modal HTML Structure
+### Theme and files
+
+In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website.
+
+### CSS folder
+This folder has all the `css` files and they are generated through SASS.
+* `sass --no-source-map --style=compressed _styles.scss:styles.css` will output `styles.css`
+* `sass --no-source-map --style=compressed media:./` will output all the files of `media` folder
+
+### IMG folder
+This folder contains all the images and vectors.
+* If you want to add an icon you should add it to `symbols.svg` and basically use it like this: `<svg><use xlink:href="img/symbols.svg#check"></use></svg>`
+
+###
+
 
 ```HTML
 <div class="modal-js" data-modal-js="">
@@ -12,130 +26,4 @@
 		</button>
 	</div>
 </div>
-```
-
-**This HTML structure is within the JS file and only admits some configurations**.
-
----
-
-### Create a Modal
-To create a modal you must use the following code:
-```JS
-const modalConfig = {
-	background: 'rgba(0, 0, 0, 0.6)',
-	body: '<p>Hello modal, ANY HTML can be inserted here.</p>',
-	containerBackground: '#FFFFFF',
-	heading: '<h2>Hello heading</h2>',
-	id: 'unique-modal-id-name',
-	opened: 0
-};
-
-window.onload = () => createModal(modalConfig);
-```
-
-* `modalConfig` is an object that has all the possible configurations.
-* `background` is the background color of the modal. If omitted, defaults to 'rgba(0, 0, 0, 0.6)'.
-* `body` it must be a single line HTML. It's mandatory.
-* `containerBackground` is the background color of the container. If omitted, defaults to '#FFFFFF'.
-* `heading` it must be a single line HTML. It's mandatory.
-* `id` is a unique id name and it's only useful if a button opens the modal. It's mandatory.
-* `opened` can be `0` or `1`. If `0`, modal is initially hidden. If omitted defaults to `1`.
-
-Also note that in `modal-js.js` file, there is `const` value that must be defined so that modal-js styles are called.
-```JS
-const modalJsCssUrl = 'css/modal-js.css';
-```
-
----
-
-### Button HTML Structure
-
-```HTML
-<button class="button-modal-js" data-modal-js="unique-modal-id-name" type="button">Open unique modal id</button>
-```
-* `class` must be respected.
-* `data-modal-js` attribute value must be the same as in the modal.
-
----
-
-### Helper classes
-
-##### `no-padding`
-* Adding this class to an element will make to touch the left and right edges.
-
----
-
-### Example to add an element side to side
-* This is an example to add an element, side to side inside the content (touching the left and right edges).
-* Note that the `div` has `no-padding` class.
-
-```HTML
-<div class="no-padding">
-	<img src="https://www.talkwalker.com/images/2020/blog-headers/image-analysis.png" alt="">
-</div>
-```
-
----
-
-### CSS Variables
-* This variables can be setted via CSS and only a few of them can be setted from javascript when `createModal` is called.
-
-##### `--modal-js--background`
-* Sets the background color of the modal.
-* The default value is: `rgba(0, 0, 0, 0.6)`
-
-##### `--animation_close--time`
-* Sets the duration of the closing animation.
-* The default value is: `0.4s`
-
-##### `--animation_open--time`
-* Sets the duration of the opening animation.
-* The default value is: `0.4s`
-
-##### `--modal-js--container--background`
-* Sets the background color of the container.
-* The default value is: `white`
-
-##### `--modal-js--container--color`
-* Sets the color of the text and heading inside the container.
-* The default value is: `black`
-* If the tag has its own color setted, it won't inherit the color of the content container.
-
-##### `--modal-js--container--max-width`
-* Sets the maximum width of the container.
-* The default value is: `782px`
-
-##### `--modal-js--content--padding-bottom`
-* Sets the padding-bottom of the content, so that it's not over the edges.
-* The default value is: `20px`
-
-##### `--modal-js--content--padding-left`
-* Sets the padding-bottom of the content, so that it's not over the edges.
-* The default value is: `24px`
-
-##### `--modal-js--content--padding-right`
-* Sets the padding-bottom of the content, so that it's not over the edges.
-* The default value is: `24px`
-
-##### `--modal-js--content--padding-top`
-* Sets the padding-bottom of the content, so that it's not over the edges.
-* The default value is: `20px`
-
----
-
-### Real Example
-
-```HTML
-<main>
-	<button class="button-modal-js" data-modal-js="work-details" type="button">Check details</button>
-</main>
-<script>
-	const modalConfig = {
-		body: '<p>This is a list of details</p><ul><li>Detail 01</li><li>Detail 02</li></ul>',
-		heading: '<h2>Details</h2>',
-		id: 'work-details'
-	};
-
-	window.onload = () => createModal(modalConfig);
-</script>
 ```
