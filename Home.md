@@ -24,6 +24,7 @@ This folder contains all the images and vectors.
 This folder contains all the js files.
 
 ---
+
 ### root
 * In the root you will find all the templates.
 * The files contains all the HTML for the different pages.
@@ -42,4 +43,13 @@ This folder contains all the js files.
   * page-thank-you.php
 * Almost all other files are template fragments called within the pages with `get_template_part()`
 
-###
+---
+
+### Contact form config
+1. Go to `Contact` on the dashboard menu
+2. Edit the only contact form.
+3. Once there, you will see 4 tabs: `Form`, `Mail`, `Messages`, `Additional Settings`.
+4. `Form` tab contains the HTML of the form.
+5. `Mail` tab contains the mail configuration and also the message of the body in HTML.
+6. `Messages` tab can be ignored. We don't use it.
+7. Same as before for `Additional Settings` tab.
