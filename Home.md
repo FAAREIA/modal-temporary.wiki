@@ -82,6 +82,8 @@ This folder contains all the js files.
 ---
 
 ### Password protected log in
+**This plugin is only in the .com site!!**
+
 1. First login with the password: francesco123
 2. Then login as always into the dashboard
 3. Go to `Plugins` > `Password Protected` > `Settings`
