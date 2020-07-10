@@ -1,3 +1,15 @@
+Index
+* [Theme and files](#theme-and-files)
+* [css folder](#css-folder)
+* [img folder](#img-folder)
+* [js folder](#js-folder)
+* [root](#root)
+* [Contact form config](#contact-form-config)
+* [How to update the theme?](#how-to-update-the-theme?)
+* [Password protected log in](#password-protected-log-in)
+
+---
+
 ### Theme and files
 In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website.
 
@@ -53,3 +65,18 @@ This folder contains all the js files.
 5. `Mail` tab contains the mail configuration and also the message of the body in HTML.
 6. `Messages` tab can be ignored. We don't use it.
 7. Same as before for `Additional Settings` tab.
+
+---
+
+### How to update the theme?
+* Never delete the theme and upload a new one
+* Replace the files in the theme using `WP File Manager`. It's on the dashboard menu.
+
+---
+
+### Password protected log in
+1. First login with the password: francesco123
+2. Then login as always into the dashboard
+3. Go to `/wp-admin/options-general.php?page=password-protected`
+4. In there you can enable/disable the plugin and change the password.
+5. Don't forget to click on `Save changes` button.
