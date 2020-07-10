@@ -4,8 +4,8 @@ Index
 * [img folder](#img-folder)
 * [js folder](#js-folder)
 * [template folder](#template-folder)
-* [Contact form config](#contact-form-config)
 * [How to update the theme?](#how-to-update-the-theme)
+* [Update contact form config](#update-contact-form-config)
 * [Password protected log in](#password-protected-log-in)
 * [How to minify?](#how-to-minify)
 
@@ -15,6 +15,8 @@ Index
 * SASS
 * Node.js
 * Check `package.json` in the repository to see the dependencies
+* `src` folder contains the files to minify
+* `public` folder contains the minified files and these are the ones to upload
 
 ---
 
@@ -60,7 +62,14 @@ This folder contains all the js files.
 
 ---
 
-### Contact form config
+### How to update the theme?
+* Never delete the theme and upload a new one
+* Replace the files in the theme using `WP File Manager`. It's on the dashboard menu.
+* In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website and this is where you upload the updates.
+
+---
+
+### Update contact form config
 1. Go to `Contact` on the dashboard menu
 2. Edit the only contact form.
 3. Once there, you will see 4 tabs: `Form`, `Mail`, `Messages`, `Additional Settings`.
@@ -68,13 +77,6 @@ This folder contains all the js files.
 5. `Mail` tab contains the mail configuration and also the message of the body in HTML.
 6. `Messages` tab can be ignored. We don't use it.
 7. Same as before for `Additional Settings` tab.
-
----
-
-### How to update the theme?
-* Never delete the theme and upload a new one
-* Replace the files in the theme using `WP File Manager`. It's on the dashboard menu.
-* In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website and this is where you upload the updates.
 
 ---
 
