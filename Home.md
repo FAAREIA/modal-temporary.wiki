@@ -1,4 +1,5 @@
 Index
+* [Basic requirements](#basic-requirements)
 * [Theme and files](#theme-and-files)
 * [css folder](#css-folder)
 * [img folder](#img-folder)
@@ -7,11 +8,19 @@ Index
 * [Contact form config](#contact-form-config)
 * [How to update the theme?](#how-to-update-the-theme)
 * [Password protected log in](#password-protected-log-in)
+* [How to minify?](#how-to-minify)
+
+---
+
+### Basic requirements
+* SASS
+* Node.js
+* Check `package.json` in the repository to see the dependencies
 
 ---
 
 ### Theme and files
-In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website.
+In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website and this is where you upload the updates.
 
 ---
 
@@ -80,3 +89,15 @@ This folder contains all the js files.
 3. Go to `/wp-admin/options-general.php?page=password-protected`
 4. In there you can enable/disable the plugin and change the password.
 5. Don't forget to click on `Save changes` button.
+
+---
+
+### How to minify?
+1. Meet the [basic requirements](#basic-requirements)
+2. Clone the repository
+3. Run `npm run build` in the root of the repository you just downloaded/cloned
+4. Copy from `src` folder to `public` folder, the following files: `functions.php`, `head.php`, `password-protected-login.php`
+5. Manually minify `head.php`
+6. Copy `src/js` to `public/js` and minify the `js` files using an online tool.
+7. Done, all files are minified and can be uploaded to `/public_html/wp-content/themes/animate/`.
+8. Update the repository
