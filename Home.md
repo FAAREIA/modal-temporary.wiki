@@ -12,6 +12,7 @@ Index
 ---
 
 ### Basic requirements
+* Git (to clone or update this repository)
 * SASS
 * Node.js
 * Check `package.json` in the repository to see the dependencies
