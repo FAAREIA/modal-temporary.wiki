@@ -1,10 +1,9 @@
 Index
 * [Basic requirements](#basic-requirements)
-* [Theme and files](#theme-and-files)
 * [css folder](#css-folder)
 * [img folder](#img-folder)
 * [js folder](#js-folder)
-* [root](#root)
+* [template folder](#template-folder)
 * [Contact form config](#contact-form-config)
 * [How to update the theme?](#how-to-update-the-theme)
 * [Password protected log in](#password-protected-log-in)
@@ -16,11 +15,6 @@ Index
 * SASS
 * Node.js
 * Check `package.json` in the repository to see the dependencies
-
----
-
-### Theme and files
-In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website and this is where you upload the updates.
 
 ---
 
@@ -46,8 +40,8 @@ This folder contains all the js files.
 
 ---
 
-### root
-* In the root you will find all the templates.
+### template folder
+* This folder contains all the PHP templates.
 * The files contains all the HTML for the different pages.
 * Every page on the website is created in Wordpress with a specific slug, and this **slug is used for the filename**.
 * Pages files:
@@ -80,6 +74,7 @@ This folder contains all the js files.
 ### How to update the theme?
 * Never delete the theme and upload a new one
 * Replace the files in the theme using `WP File Manager`. It's on the dashboard menu.
+* In the theme folder `/public_html/wp-content/themes/animate/` you will find all the files used in the website and this is where you upload the updates.
 
 ---
 
