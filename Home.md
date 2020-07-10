@@ -84,7 +84,7 @@ This folder contains all the js files.
 ### Password protected log in
 1. First login with the password: francesco123
 2. Then login as always into the dashboard
-3. Go to `/wp-admin/options-general.php?page=password-protected`
+3. Go to `Plugins` > `Password Protected` > `Settings`
 4. In there you can enable/disable the plugin and change the password.
 5. Don't forget to click on `Save changes` button.
 
