@@ -5,7 +5,7 @@ Index
 * [js folder](#js-folder)
 * [root](#root)
 * [Contact form config](#contact-form-config)
-* [How to update the theme?](#how-to-update-the-theme?)
+* [How to update the theme?](#how-to-update-the-theme)
 * [Password protected log in](#password-protected-log-in)
 
 ---
@@ -43,7 +43,7 @@ This folder contains all the js files.
 * Every page on the website is created in Wordpress with a specific slug, and this **slug is used for the filename**.
 * Pages files:
   * 404.php - This is a CMS recognized file
-  * front-page.php - This is a CMS recognized file
+  * front-page.php - This is the home page
   * page-24-hour-blood-pressure-monitor.php
   * page-24-hour-ecg-holter-monitor.php
   * page-about-me-private-cardiologist-london.php
